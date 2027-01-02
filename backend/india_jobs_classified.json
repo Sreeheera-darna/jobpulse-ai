@@ -1952,69 +1952,6 @@
         }
     },
     {
-        "absolute_url": "https://stripe.com/jobs/search?gh_jid=8237526",
-        "data_compliance": [
-            {
-                "type": "gdpr",
-                "requires_consent": false,
-                "requires_processing_consent": false,
-                "requires_retention_consent": false,
-                "retention_period": null,
-                "demographic_data_consent_applies": false
-            }
-        ],
-        "education": "education_required",
-        "internal_job_id": 3564583,
-        "location": {
-            "name": "Bengaluru"
-        },
-        "metadata": null,
-        "id": 8237526,
-        "updated_at": "2026-12-15T17:30:24-05:00",
-        "requisition_id": "See Opening ID",
-        "title": "SDC Recruiter",
-        "company_name": "Stripe",
-        "first_published": "2026-10-05T02:50:19-04:00",
-        "language": "en",
-        "application_deadline": null,
-        "content": "&lt;p&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Stripe&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone&#39;s reach while doing the most important work of your career.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The recruiting team seeks to build the culture of Stripe by aligning the strongest global talent to our highest impact business needs. They focus on bringing Stripe’s operating principles to life in their recruiting processes, providing the highest-quality candidate experience, and leveraging data driven storytelling to influence the business.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;To further this important mission, we are looking for a consultative and creative recruiter to grow and scale our Business &amp;amp; Core teams in APAC. You can expect high impact and wide-ranging responsibilities: owning full-cycle recruiting, driving hiring strategy, and delivering best-in-class candidate experience. This person must be a builder who thrives in a learning environment—unafraid to try new things, embrace new ideas, and welcome suggestions for how we can iterate on our processes.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Fulfill junior to senior level and high volume requisitions, scaling up teams across Stripe Delivery Center in India, Bangalore&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Partner with multiple senior stakeholders with varying priorities to understand their hiring objectives and drive recruiting strategies to build a strong leadership team for the Operations org&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Partner closely with recruiting analytics to ensure accurate reporting of hiring progress back to the business&lt;/li&gt;\n&lt;li&gt;Build and drive cross-functional partnerships with compensation, human resources, finance and others to scale hiring across Stripe&lt;/li&gt;\n&lt;li&gt;Consistently generate a healthy pipeline of high quality candidates by driving initiatives across branding, events, and employee referral channels&lt;/li&gt;\n&lt;li&gt;Provide timely reporting of key metrics and insights to drive decisions and improve processes&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Minimum requirements&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;8+ years of full-cycle recruiting experience (in-house experience strongly preferred)&lt;/li&gt;\n&lt;li&gt;Strong track record in target achievements, experience managing high volume hiring in fast moving environment&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience partnering with senior executives throughout the recruiting process, acting as an effective hiring partner and trusted advisor&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;High agency, can handle ambiguity in a fast-moving organization, and thrives on a high level of autonomy and responsibility&lt;/li&gt;\n&lt;li&gt;Proven abilities to attract passive candidates and build a diverse pipelines&lt;/li&gt;\n&lt;li&gt;Strong in data driven approach to problem solving; you enjoy making sense of the trends and using the insights to improve recruiting strategies&lt;/li&gt;\n&lt;li&gt;Strong written and verbal communication skills with the ability to influence stakeholders internally and externally&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Preferred requirements&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience with India market hiring&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience with reporting work, proficient in data tools such as Visier, Greenhouse Reports, GoodTime, Gem etc&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Ability to quickly adopt new recruiting technologies, AI and optimize workflows for scale&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;",
-        "departments": [
-            {
-                "id": 61581,
-                "name": "6520 Recruiting",
-                "child_ids": [],
-                "parent_id": 78726
-            }
-        ],
-        "offices": [
-            {
-                "id": 87000,
-                "name": "India Locations",
-                "location": null,
-                "child_ids": [
-                    84345,
-                    80454,
-                    80444
-                ],
-                "parent_id": 4260
-            }
-        ],
-        "ai_disclaimer": null,
-        "include_ai_disclaimer": false,
-        "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8237526/ai_opt_out",
-        "source_company": "stripe",
-        "company": "stripe",
-        "source": "Greenhouse",
-        "ai_classification": {
-            "role_category": "Other",
-            "city": "Bengaluru",
-            "experience_level": "Experienced",
-            "employment_type": "Full-time",
-            "is_fresher_eligible": false,
-            "confidence": 0.95
-        }
-    },
-    {
         "absolute_url": "https://stripe.com/jobs/search?gh_jid=8288879",
         "data_compliance": [
             {
@@ -2071,6 +2008,69 @@
         "ai_classification": {
             "role_category": "Other",
             "city": "Bangalore",
+            "experience_level": "Experienced",
+            "employment_type": "Full-time",
+            "is_fresher_eligible": false,
+            "confidence": 0.95
+        }
+    },
+    {
+        "absolute_url": "https://stripe.com/jobs/search?gh_jid=8237526",
+        "data_compliance": [
+            {
+                "type": "gdpr",
+                "requires_consent": false,
+                "requires_processing_consent": false,
+                "requires_retention_consent": false,
+                "retention_period": null,
+                "demographic_data_consent_applies": false
+            }
+        ],
+        "education": "education_required",
+        "internal_job_id": 3564583,
+        "location": {
+            "name": "Bengaluru"
+        },
+        "metadata": null,
+        "id": 8237526,
+        "updated_at": "2026-12-15T17:30:24-05:00",
+        "requisition_id": "See Opening ID",
+        "title": "SDC Recruiter",
+        "company_name": "Stripe",
+        "first_published": "2026-10-05T02:50:19-04:00",
+        "language": "en",
+        "application_deadline": null,
+        "content": "&lt;p&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About Stripe&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone&#39;s reach while doing the most important work of your career.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the team&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The recruiting team seeks to build the culture of Stripe by aligning the strongest global talent to our highest impact business needs. They focus on bringing Stripe’s operating principles to life in their recruiting processes, providing the highest-quality candidate experience, and leveraging data driven storytelling to influence the business.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;To further this important mission, we are looking for a consultative and creative recruiter to grow and scale our Business &amp;amp; Core teams in APAC. You can expect high impact and wide-ranging responsibilities: owning full-cycle recruiting, driving hiring strategy, and delivering best-in-class candidate experience. This person must be a builder who thrives in a learning environment—unafraid to try new things, embrace new ideas, and welcome suggestions for how we can iterate on our processes.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Fulfill junior to senior level and high volume requisitions, scaling up teams across Stripe Delivery Center in India, Bangalore&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Partner with multiple senior stakeholders with varying priorities to understand their hiring objectives and drive recruiting strategies to build a strong leadership team for the Operations org&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Partner closely with recruiting analytics to ensure accurate reporting of hiring progress back to the business&lt;/li&gt;\n&lt;li&gt;Build and drive cross-functional partnerships with compensation, human resources, finance and others to scale hiring across Stripe&lt;/li&gt;\n&lt;li&gt;Consistently generate a healthy pipeline of high quality candidates by driving initiatives across branding, events, and employee referral channels&lt;/li&gt;\n&lt;li&gt;Provide timely reporting of key metrics and insights to drive decisions and improve processes&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Minimum requirements&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;8+ years of full-cycle recruiting experience (in-house experience strongly preferred)&lt;/li&gt;\n&lt;li&gt;Strong track record in target achievements, experience managing high volume hiring in fast moving environment&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience partnering with senior executives throughout the recruiting process, acting as an effective hiring partner and trusted advisor&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;High agency, can handle ambiguity in a fast-moving organization, and thrives on a high level of autonomy and responsibility&lt;/li&gt;\n&lt;li&gt;Proven abilities to attract passive candidates and build a diverse pipelines&lt;/li&gt;\n&lt;li&gt;Strong in data driven approach to problem solving; you enjoy making sense of the trends and using the insights to improve recruiting strategies&lt;/li&gt;\n&lt;li&gt;Strong written and verbal communication skills with the ability to influence stakeholders internally and externally&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Preferred requirements&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience with India market hiring&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Experience with reporting work, proficient in data tools such as Visier, Greenhouse Reports, GoodTime, Gem etc&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Ability to quickly adopt new recruiting technologies, AI and optimize workflows for scale&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;",
+        "departments": [
+            {
+                "id": 61581,
+                "name": "6520 Recruiting",
+                "child_ids": [],
+                "parent_id": 78726
+            }
+        ],
+        "offices": [
+            {
+                "id": 87000,
+                "name": "India Locations",
+                "location": null,
+                "child_ids": [
+                    84345,
+                    80454,
+                    80444
+                ],
+                "parent_id": 4260
+            }
+        ],
+        "ai_disclaimer": null,
+        "include_ai_disclaimer": false,
+        "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8237526/ai_opt_out",
+        "source_company": "stripe",
+        "company": "stripe",
+        "source": "Greenhouse",
+        "ai_classification": {
+            "role_category": "Other",
+            "city": "Bengaluru",
             "experience_level": "Experienced",
             "employment_type": "Full-time",
             "is_fresher_eligible": false,
@@ -3086,7 +3086,7 @@
         ],
         "ai_disclaimer": null,
         "include_ai_disclaimer": null,
-        "ai_opt_out_request_url": null,
+        "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8829837002/ai_opt_out",
         "source_company": "gitlab",
         "company": "gitlab",
         "source": "Greenhouse",
@@ -10997,7 +10997,7 @@
             }
         ],
         "id": 8022979,
-        "updated_at": "2026-12-21T01:20:12-05:00",
+        "updated_at": "2027-01-01T16:16:03-05:00",
         "requisition_id": "P25279_3478133",
         "title": "Senior Product Designer",
         "company_name": "Okta",
